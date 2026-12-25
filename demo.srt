@@ -1,84 +1,84 @@
 1
-00:00:03,000 --> 00:00:11,000
+00:00:03,000 --> 00:00:09,640
 Ask in plain English: add the customers from this file
 
 2
-00:00:11,000 --> 00:00:16,880
+00:00:09,640 --> 00:00:15,440
 Nothing is added until you approve
 
 3
-00:00:16,880 --> 00:00:19,880
+00:00:15,440 --> 00:00:18,440
 Approved: three customers added
 
 4
-00:00:19,880 --> 00:00:24,360
+00:00:18,440 --> 00:00:22,920
 They are now in the CRM
 
 5
-00:00:24,360 --> 00:00:30,160
+00:00:22,920 --> 00:00:28,720
 Add a single customer in one sentence
 
 6
-00:00:30,160 --> 00:00:35,960
+00:00:28,720 --> 00:00:34,520
 Review the details, then approve
 
 7
-00:00:35,960 --> 00:00:38,160
+00:00:34,520 --> 00:00:37,120
 Customer added, with an Undo button
 
 8
-00:00:38,160 --> 00:00:44,160
+00:00:37,120 --> 00:00:42,520
 Now ask for a welcome e-mail
 
 9
-00:00:44,160 --> 00:00:53,120
+00:00:42,520 --> 00:00:49,120
 See the recipient and the text before anything is sent
 
 10
-00:00:53,120 --> 00:00:54,320
+00:00:49,120 --> 00:00:50,320
 Approved: sending
 
 11
-00:00:54,320 --> 00:01:00,320
+00:00:50,320 --> 00:00:56,320
 Mani reports what the mail server said. Accepted is not yet delivered
 
 12
-00:01:00,320 --> 00:01:07,520
+00:00:56,320 --> 00:01:03,520
 And here it is, in the test inbox
 
 13
-00:01:07,520 --> 00:01:13,240
+00:01:03,520 --> 00:01:09,320
 Change a price by asking
 
 14
-00:01:13,240 --> 00:01:17,920
+00:01:09,320 --> 00:01:14,000
 Old price and new price, side by side. You decide
 
 15
-00:01:17,920 --> 00:01:18,920
+00:01:14,000 --> 00:01:15,000
 Applying the change
 
 16
-00:01:18,920 --> 00:01:22,000
+00:01:15,000 --> 00:01:18,200
 Price updated
 
 17
-00:01:22,000 --> 00:01:24,800
+00:01:18,200 --> 00:01:21,000
 Changed your mind? Press Undo
 
 18
-00:01:24,800 --> 00:01:27,800
+00:01:21,000 --> 00:01:24,120
 The old price is restored
 
 19
-00:01:27,800 --> 00:01:32,400
+00:01:24,120 --> 00:01:28,720
 Schedule a daily SEO check
 
 20
-00:01:32,400 --> 00:01:38,000
+00:01:28,720 --> 00:01:34,320
 It only reports: changes and messages still need your approval
 
 21
-00:01:38,000 --> 00:01:48,400
+00:01:34,320 --> 00:01:44,720
 Ask a content specialist for a welcome message
 
